@@ -1,22 +1,22 @@
-## Hi, I'm Vinayak
+### Hi, I'm Vinayak 👋
 
-I build AI for finance. Software developer full-time, quant part-time. Doing an MS in Quantitative Finance at Baruch College; BS in Computer Science from Case Western Reserve University (2022).
+I build AI systems for finance: agents, orchestration, and the infrastructure that runs them. Software engineer by trade, doing an MS in Quantitative Finance at Baruch. Right now: an event-driven trading system for the SIG Predictions Cup.
 
-Most of my work is putting AI to use: wiring LLMs and agents into real systems, orchestrating them, and building the infrastructure that keeps them safe to run. In finance that means trading systems and portfolio models.
+### 🔨 Recently building
 
-### Projects
+<!-- building starts -->
+* [**omarchy-nous-theme**](https://github.com/viniemm/omarchy-nous-theme): Omarchy theme based on Nous Research's dark UI: ink navy, Hermes blue, 4-ink dithered backgrounds · updated 2026-11-28
+* [**topdown**](https://github.com/viniemm/topdown): One TUI to launch, resume and manage coding agents — conversations, usage, and (soon) MCP servers and skills across Claude Code, Codex, OpenCode, Pi, Hermes and more · updated 2026-11-26
+* [**blue80**](https://github.com/viniemm/blue80): Pixel-art football card game in Godot 4: poker hands drive the plays, edge comes from hand equity and reading partial information. · updated 2026-10-14
+* [**BASIS-Automated-Stock-Investment-Software**](https://github.com/viniemm/BASIS-Automated-Stock-Investment-Software): Personalized NASDAQ/NYSE stock portfolios from an investor's risk tolerance and horizon. React + Django. CWRU senior project. · updated 2022-12-12
+<!-- building ends -->
 
-- **[BASIS](https://github.com/viniemm/BASIS-Automated-Stock-Investment-Software)**: builds personalized NASDAQ/NYSE stock portfolios from an investor's risk tolerance and time horizon. React, Django, Docker.
-- **[topdown](https://github.com/viniemm/topdown)**: one terminal UI to launch, resume and manage AI coding agents (Claude Code, Codex, OpenCode and others). Go, Bubble Tea.
-- **[omarchy-nous-theme](https://github.com/viniemm/omarchy-nous-theme)**: a dark Omarchy desktop theme based on Nous Research's UI.
-- **[viniemm.com](https://viniemm.com)**: my site, with write-ups on what I'm building.
+### 📝 Recent writing
 
-Currently working on: an event-driven algorithmic trading system for the SIG Predictions Cup.
+<!-- writing starts -->
+* First posts are on the way at [viniemm.com](https://viniemm.com).
+<!-- writing ends -->
 
-### Tools
-
-LLM agents · agent orchestration · MCP · sandboxing · Python · Go · TypeScript · Linux
-
-### Contact
+---
 
 [viniemm.com](https://viniemm.com) · [LinkedIn](https://www.linkedin.com/in/viniemm/) · [X @viniemm](https://x.com/viniemm)
