@@ -1,8 +1,8 @@
-### Hi, I'm Vinayak 👋
+### Hi, I'm Vinayak
 
 I build AI systems for finance: agents, orchestration, and the infrastructure that runs them. Software engineer by trade, doing an MS in Quantitative Finance at Baruch. Right now: an event-driven trading system for the SIG Predictions Cup.
 
-### 🔨 Recently building
+### Recently building
 
 <!-- building starts -->
 * [**omarchy-nous-theme**](https://github.com/viniemm/omarchy-nous-theme): Omarchy theme based on Nous Research's dark UI: ink navy, Hermes blue, 4-ink dithered backgrounds · updated 2026-11-28
@@ -11,7 +11,7 @@ I build AI systems for finance: agents, orchestration, and the infrastructure th
 * [**BASIS-Automated-Stock-Investment-Software**](https://github.com/viniemm/BASIS-Automated-Stock-Investment-Software): Personalized NASDAQ/NYSE stock portfolios from an investor's risk tolerance and horizon. React + Django. CWRU senior project. · updated 2022-12-12
 <!-- building ends -->
 
-### 📝 Recent writing
+### Recent writing
 
 <!-- writing starts -->
 * First posts are on the way at [viniemm.com](https://viniemm.com).
