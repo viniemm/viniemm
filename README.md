@@ -1,6 +1,11 @@
-### Hi, I'm Vinayak
+### Hi, I'm Vini
 
-I build AI systems for finance: agents, orchestration, and the infrastructure that runs them. Software engineer by trade, doing an MS in Quantitative Finance at Baruch. Right now: an event-driven trading system for the SIG Predictions Cup.
+Currently exploring NYC as a quant (MS in Quantitative Finance at Baruch).
+I love building AI for finance, and tools that make AI agents actually useful.
+Check some of them out below.
+
+Reach out at [vinayak.mathur1007@gmail.com](mailto:vinayak.mathur1007@gmail.com), or DM me on [X](https://x.com/viniemm).
+Also check out my ramblings on [X](https://x.com/viniemm) and [viniemm.com](https://viniemm.com).
 
 ### Recently building
 
